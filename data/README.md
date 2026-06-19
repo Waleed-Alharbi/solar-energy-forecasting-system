@@ -1,11 +1,16 @@
 # Data
 
-This repository includes a small sample dataset for demonstration only.
+The full dataset is **not included** in this repository due to size and data-sharing restrictions.
 
-The full raw and processed datasets are not included in the repository to avoid uploading large or restricted data files.
-Place your full datasets in:
+This repository includes only:
 
-- `data/raw/`
-- `data/processed/`
+- `sample/sample_schema.csv` — a small synthetic file that demonstrates the expected data format.
 
-Then run the preprocessing and training scripts from the project root.
+To run the full pipeline locally, place your private datasets in:
+
+```text
+data/raw/
+data/processed/
+```
+
+These folders are ignored by Git using `.gitignore` to prevent accidental public uploads.

@@ -1,19 +1,46 @@
-# Python
+# Python cache
 __pycache__/
 *.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
 .venv/
 venv/
+env/
 
-# IDE
+# IDE / editor
 .idea/
 .vscode/
 
-# Data / models
-/data/raw/
-/data/processed/
-/models/*.keras
-/models/*.pkl
+# Secrets / local configuration
+.env
+*.env
+secrets.*
+config.local.*
 
-# OS
+# Raw and processed data - keep private
+/data/raw/
+/data/raw/**
+/data/processed/
+/data/processed/**
+/data/**/*.csv
+!/data/sample/
+!/data/sample/README.md
+!/data/sample/sample_schema.csv
+
+# Trained models and scalers - keep private
+/models/*
+!/models/README.md
+*.keras
+*.h5
+*.pkl
+*.joblib
+
+# Generated outputs
+outputs/
+logs/
+*.log
+
+# OS files
 .DS_Store
 Thumbs.db
